@@ -11,4 +11,6 @@ const customIcon = L.icon({
   iconAnchor: [23, 56] // Which point of the icon sits on the exact coordinate
 });
 
+// Dropping the marker
 const marker = L.marker([34.04915, -118.09462], { icon: customIcon }).addTo(map);
+

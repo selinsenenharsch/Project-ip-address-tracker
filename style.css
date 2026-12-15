@@ -1,4 +1,4 @@
-/* 1. Basic Reset */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -10,16 +10,15 @@ body {
   color: hsl(0, 0%, 17%);
 }
 
-/* 2. Top Blue Banner */
 .top-section {
   background-image: url('./images/pattern-bg-mobile.png');
   background-size: cover;
   background-position: center;
-  height: 300px; /* Fixed height so the white card naturally hangs below it! */
+  height: 300px; 
   padding: 25px 20px;
   text-align: center;
   position: relative;
-  z-index: 1000; /* Keeps the white card floating above the map */
+  z-index: 1000; 
 }
 
 h1 {
@@ -29,7 +28,6 @@ h1 {
   margin-bottom: 24px;
 }
 
-/* 3. Search Bar */
 .search-box {
   display: flex;
   max-width: 550px;
@@ -66,7 +64,6 @@ h1 {
   min-height: 20px;
 }
 
-/* 4. White Results Card (Mobile: Stacked) */
 .results-card {
   background-color: white;
   max-width: 1110px;
@@ -93,16 +90,16 @@ h1 {
   font-weight: 500;
 }
 
-/* 5. Map Area */
+
 #map {
   width: 100%;
-  height: calc(100vh - 300px); /* Fills the rest of the screen below the banner */
+  height: calc(100vh - 300px); 
   min-height: 500px;
   background-color: #e5e3df;
   z-index: 1;
 }
 
-/* 6. Desktop View (768px and wider) */
+
 @media (min-width: 768px) {
   .top-section {
     background-image: url('./images/pattern-bg-desktop.png');
@@ -115,7 +112,7 @@ h1 {
   }
 
   .results-card {
-    flex-direction: row; /* Side-by-side on desktop */
+    flex-direction: row; 
     justify-content: space-between;
     text-align: left;
     padding: 36px 32px;
@@ -128,7 +125,6 @@ h1 {
     border-right: 1px solid hsl(0, 0%, 85%);
   }
 
-  /* Remove the line on the last item (ISP) */
   .result-item:last-child {
     border-right: none;
     padding-right: 0;

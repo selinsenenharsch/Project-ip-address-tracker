@@ -17,43 +17,48 @@
 
 <body>
 
-  <h1>IP Address Tracker</h1>
+ <header class="top-section">
+    <h1>IP Address Tracker</h1>
 
-  <form id="search-form">
-    <input type="text" id="search-input" placeholder="Search for any IP address or domain"
-      aria-label="Search for any IP address or domain">
-    <button type="submit" aria-label="Search">
-      <img src="./images/icon-arrow.svg" alt="">
-    </button>
-  </form>
+    <form id="search-form" class="search-box">
+      <input 
+        type="text" 
+        id="search-input" 
+        placeholder="Search for any IP address or domain" 
+        aria-label="Search for any IP address or domain"
+        required
+      />
+      <button type="submit" aria-label="Submit search">
+        <img src="./images/icon-arrow.svg" alt="" />
+      </button>
+    </form>
 
-  <section class="info-card" aria-live="polite">
-    <div class="info-item">
-      <h2>IP Address</h2>
-      <p id="ip-display">192.212.174.101</p>
-    </div>
+    <p id="error-msg" class="error-text" aria-live="polite"></p>
 
-    <div class="info-item">
-      <h2>Location</h2>
-      <p id="location-display">Brooklyn, NY 10001</p>
-    </div>
-
-    <div class="info-item">
-      <h2>Timezone</h2>
-      <p id="timezone-display">UTC -05:00</p>
-    </div>
-
-    <div class="info-item">
-      <h2>ISP</h2>
-      <p id="isp-display">SpaceX Starlink</p>
-    </div>
-  </section>
+    <section class="results-card" aria-label="IP Address Information" aria-live="polite">
+      <div class="result-item">
+        <h2>IP Address</h2>
+        <p id="ip-text">192.212.174.101</p>
+      </div>
+      <div class="result-item">
+        <h2>Location</h2>
+        <p id="location-text">Brooklyn, NY 10001</p>
+      </div>
+      <div class="result-item">
+        <h2>Timezone</h2>
+        <p id="timezone-text">UTC -05:00</p>
+      </div>
+      <div class="result-item">
+        <h2>ISP</h2>
+        <p id="isp-text">SpaceX Starlink</p>
+      </div>
+    </section>
   </header>
 
   <main>
     <div id="map"></div>
   </main>
-
+  
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
     Coded by <a href="#">Selin Senen</a>.

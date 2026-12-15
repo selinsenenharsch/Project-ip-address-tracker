@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   <title>Frontend Mentor | IP Address Tracker</title>
 
@@ -13,21 +14,50 @@
   <link rel="stylesheet" href="./style.css">
   <script src="./app.js" defer></script>
 </head>
+
 <body>
 
-  IP Address Tracker
+  <h1>IP Address Tracker</h1>
 
-  Search for any IP address or domain
+  <form id="search-form">
+    <input type="text" id="search-input" placeholder="Search for any IP address or domain"
+      aria-label="Search for any IP address or domain">
+    <button type="submit" aria-label="Search">
+      <img src="./images/icon-arrow.svg" alt="">
+    </button>
+  </form>
 
-  IP Address
-  Location
-  Timezone
-    UTC <!-- add offset value dynamically using the API -->
-  ISP
-  
+  <section class="info-card" aria-live="polite">
+    <div class="info-item">
+      <h2>IP Address</h2>
+      <p id="ip-display">192.212.174.101</p>
+    </div>
+
+    <div class="info-item">
+      <h2>Location</h2>
+      <p id="location-display">Brooklyn, NY 10001</p>
+    </div>
+
+    <div class="info-item">
+      <h2>Timezone</h2>
+      <p id="timezone-display">UTC -05:00</p>
+    </div>
+
+    <div class="info-item">
+      <h2>ISP</h2>
+      <p id="isp-display">SpaceX Starlink</p>
+    </div>
+  </section>
+  </header>
+
+  <main>
+    <div id="map"></div>
+  </main>
+
   <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
     Coded by <a href="#">Selin Senen</a>.
   </footer>
 </body>
+
 </html>

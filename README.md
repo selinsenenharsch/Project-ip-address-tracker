@@ -23,7 +23,7 @@ A responsive web application that detects a user's public IP address on initial 
 ## Local Setup
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/selinsenenharsch/Project-ip-address-tracker.git](https://github.com/selinsenenharsch/Project-ip-address-tracker.git)
+   git clone https://github.com/selinsenenharsch/Project-ip-address-tracker.git
 
 # Project Reflection
 
@@ -31,7 +31,7 @@ A responsive web application that detects a user's public IP address on initial 
 Building the IP Address Tracker was my first time combining a third party mapping library with a live geolocation API, so I approached it step by step. I started with semantic HTML5 and mobile first CSS, then added the LeafletJS map and custom pin, and finally connected the IPify Geolocation API. Working in small, incremental commits made it much easier to test each layer and see my progress as each feature came to life on screen.
 
 ## Challenges & Solutions
-Integrating the API required careful reading, searching, and testing. Because IPify uses different query parameters for IP addresses (`&ipAddress=`) and domain names (`&domain=`)—and omits both on initial load—I wrote regular expression checks to validate user input before sending a `fetch()` request. I also added `try/catch` error handling and `aria-live` messages so invalid inputs or blocked requests fail gracefully.
+Integrating the API required careful reading, searching, and testing. Because IPify uses different query parameters for IP addresses (`&ipAddress=`) and domain names (`&domain=`) and omits both on initial load, I wrote regular expression checks to validate user input before sending a `fetch()` request. I also added `try/catch` error handling and `aria-live` messages so invalid inputs or blocked requests fail gracefully.
 
 On the layout side, positioning the white results card cleanly across the boundary between the header and the Leaflet map took experimentation. Setting a fixed header height with a high `z-index` kept the card floating above the map tiles. I also spent time researching how to secure my API key while I realized a free client side key has minimal risk for this static project, learning about domain restrictions was valuable practice.
 

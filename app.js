@@ -74,3 +74,17 @@ async function fetchIPData(query = '') {
     errorMsg.textContent = error.message || 'Unable to load IP data. Check your connection or disable ad-blockers.';
   }
 }
+
+searchForm.addEventListener('submit', (event) => {
+  event.preventDefault(); 
+  const userQuery = searchInput.value.trim();
+
+  if (!userQuery) {
+    errorMsg.textContent = 'Please enter an IP address or domain before searching.';
+    return;
+  }
+
+  fetchIPData(userQuery);
+});
+
+fetchIPData();
